@@ -1,0 +1,16 @@
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.7.1+cu128
+torchaudio==2.7.1+cu128
+transformers==5.12.1
+accelerate==1.14.0
+numpy==2.4.4
+scipy==1.17.1
+librosa==0.11.0
+soundfile==0.13.1
+sentencepiece==0.2.1
+protobuf==6.31.1
+safetensors==0.8.0
+huggingface-hub==1.20.1
+tqdm==4.67.3
+ipykernel==6.29.5
+pillow==12.2.0
